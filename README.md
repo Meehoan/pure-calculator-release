@@ -24,6 +24,8 @@
 
 从 [GitHub Releases](https://github.com/Meehoan/pure-calculator-release/releases/latest) 获取正式 APK 和版本更新日志。原生 Android 开发，最低支持 Android 8.0（API 26），目标 Android 15（API 35）。
 
+1.2.1 正式 APK 大小为 **416.5 KiB（426,528 字节）**。应用未声明网络权限。需用户授权的悬浮窗权限及两项前台服务权限见[隐私政策](PRIVACY.md#悬浮小窗)。
+
 ## 隐私与反馈
 
 不接入广告或用户行为统计服务，不提供应用内联网服务。历史记录及设置保存在本地。详见[隐私政策](PRIVACY.md)。欢迎在 [Issues](https://github.com/Meehoan/pure-calculator-release/issues) 反馈问题或提出建议；请勿公开私人计算记录。
