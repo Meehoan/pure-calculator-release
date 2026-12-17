@@ -1,5 +1,7 @@
 # 纯计算器
 
+[微信小程序（移动设备与电脑）](https://meehoan.github.io/pure-calculator-release/#wechat-mini)
+
 <img src="docs/assets/mint.png" width="96" alt="纯计算器薄荷绿图标">
 
 **依然纯粹，不止于简单。**
