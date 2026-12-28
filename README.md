@@ -8,7 +8,7 @@
 
 一款轻量、无广告、不联网的原生 Android 计算器。因为找不到满意的计算器，所以决定自己做一个。
 
-[官方网站](https://meehoan.github.io/pure-calculator-release/) · [下载最新版](https://github.com/Meehoan/pure-calculator-release/releases/download/v1.4/EmeraldCalculator-1.4-release.apk) · [问题反馈](https://github.com/Meehoan/pure-calculator-release/issues)
+[官方网站](https://meehoan.github.io/pure-calculator-release/) · [下载最新版](https://github.com/Meehoan/pure-calculator-release/releases/download/v1.4/EmeraldCalculator-1.4-release.apk) · [问题反馈](https://github.com/Meehoan/pure-calculator-release/issues) · [开源代码（MIT）](https://github.com/Meehoan/pure-calculator-source)
 
 ## 1.4 新版
 
